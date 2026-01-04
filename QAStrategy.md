@@ -1,0 +1,4 @@
+1. The core business elements like status change, role access, and creating projects. Because these are the features that are prone to having more defects in it and these features is important for the business.
+2. If multiple users update the same task simultaneously then there will be duplicate tasks, it will force the users to overwork and it is very time consuming.
+3. I would verify the accuracy of activity logs by checking the user entries that is which task are created by whom, what are the status of the tasks, and if the task need to reassigned. Also ensure that the tasks have valid details in it.
+4. Negative flows and Web security test scenarios can be missed due to time constraints.
